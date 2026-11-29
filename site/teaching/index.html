@@ -207,8 +207,8 @@ footer{color:var(--muted);font-size:13px;padding-block:0 40px}
 </tr>
 <tr>
 <td><strong>資料怎麼進來</strong></td>
-<td>本機執行 bat 產生 Excel，再手動複製貼上</td>
-<td>程式每天自動蒐集、評估後寫入資料檔</td>
+<td>在自己電腦上執行 bat，啟動 Python 程式上網蒐集、比對，寫入本機 Excel 的當月工作表；再手動複製到 Google Sheet</td>
+<td>程式在雲端每天自動蒐集、評估後寫入資料檔</td>
 </tr>
 <tr>
 <td><strong>改了什麼查得到嗎</strong></td>
@@ -341,10 +341,10 @@ footer{color:var(--muted);font-size:13px;padding-block:0 40px}
 <h3>場景 6：那原本是怎麼做的？</h3>
 <p class="direction">一條手繪流程線，六個步驟依序亮起</p>
 <div class="say r"><img class="face" src="img/arale-question.jpg" alt="阿拉蕾（疑問抓頭）"><div class="bubble"><div class="who">阿拉蕾<span>疑問抓頭</span></div><p>在我出場之前，這張表是怎麼產生的？</p></div></div>
-<div class="say a"><img class="face" src="img/allan-smile.jpg" alt="Allan 講師（微笑）"><div class="bubble"><div class="who">Allan 講師<span>微笑</span></div><p>我在自己電腦上有一支 bat 程式，每個月跑一次，產生當月的情資 Excel，共 14 個欄位。然後：</p>
+<div class="say a"><img class="face" src="img/allan-smile.jpg" alt="Allan 講師（微笑）"><div class="bubble"><div class="who">Allan 講師<span>微笑</span></div><p>我在自己電腦上有一支 Python 程式，用一個 bat 檔來啟動它。流程是這樣：</p>
 <ol>
-<li>執行 bat，產生當月情資 Excel</li>
-<li>手動複製貼上到 Google Sheet</li>
+<li>執行 bat，啟動 Python 程式：上網抓取各情資來源，比對後寫進本機 Excel 檔的當月工作表，共 14 個欄位</li>
+<li>把當月的情資手動複製，貼到 Google Sheet</li>
 <li>我的個人分享網站首頁連到這份 Google Sheet，讓客戶下載</li>
 <li>一個戰情看板網站也讀同一份 Google Sheet</li>
 <li>每年換一份新的 Google Sheet</li>
@@ -537,13 +537,13 @@ footer{color:var(--muted);font-size:13px;padding-block:0 40px}
 </ol></div></div>
 <div class="say a"><img class="face" src="img/allan-finger.jpg" alt="Allan 講師（豎指頭）"><div class="bubble"><div class="who">Allan 講師<span>豎指頭</span></div><p>第三點最重要。這就是我第一天說的「別影響目前的 Google sheet」。</p></div></div>
 <div class="say r"><img class="face" src="img/arale-thumb.jpg" alt="阿拉蕾（眨眼比讚）"><div class="bubble"><div class="who">阿拉蕾<span>眨眼比讚</span></div><p>而且網站、Excel、CSV 全部從同一份資料檔產生，不會有「網站跟 Excel 不一樣」的問題。</p></div></div>
-<aside class="box isms"><div class="lab">ISMS 旁註</div><h4>資料來源單一化</h4><p>改版前，同一份資料要經過「bat 產生 Excel → 手動貼到 Sheet → 各系統讀 Sheet」三手，每一手都可能出錯，也看不出被改過。
+<aside class="box isms"><div class="lab">ISMS 旁註</div><h4>資料來源單一化</h4><p>改版前，同一份資料要經過「本機 Python 程式寫入 Excel → 手動複製貼到 Sheet → 各系統讀 Sheet」三手，每一手都可能出錯，也看不出被改過。
 改版後只有一個資料來源，所有產出都由它產生，所有變更都有版本紀錄。稽核時要追「這筆資料何時進來、後來有沒有被改」，翻 GitHub 的 History 就有答案。</p></aside>
 <h3>場景 3：阿拉蕾的第一個坦白</h3>
-<p class="direction">阿拉蕾抓頭，頭上一個問號；背景是 Allan 的筆電，上面一支被鎖起來的 bat 檔</p>
+<p class="direction">阿拉蕾抓頭，頭上一個問號；背景是 Allan 的筆電，上面一支被鎖起來的 Python 程式</p>
 <div class="say r"><img class="face" src="img/arale-question.jpg" alt="阿拉蕾（疑問抓頭）"><div class="bubble"><div class="who">阿拉蕾<span>疑問抓頭</span></div><p>老師，我要先坦白一件事。</p></div></div>
 <div class="say a"><img class="face" src="img/allan-think.jpg" alt="Allan 講師（思考）"><div class="bubble"><div class="who">Allan 講師<span>思考</span></div><p>說。</p></div></div>
-<div class="say r"><img class="face" src="img/arale-question.jpg" alt="阿拉蕾（疑問抓頭）"><div class="bubble"><div class="who">阿拉蕾<span>疑問抓頭</span></div><p>您原本產生情資的那支 bat 程式在您自己的電腦上，<strong>我看不到</strong>。我在雲端的工作環境，只碰得到這個 repo 和公開網路。</p></div></div>
+<div class="say r"><img class="face" src="img/arale-question.jpg" alt="阿拉蕾（疑問抓頭）"><div class="bubble"><div class="who">阿拉蕾<span>疑問抓頭</span></div><p>您原本產生情資的那支 Python 程式（用 bat 啟動）在您自己的電腦上，<strong>我看不到</strong>。我在雲端的工作環境，只碰得到這個 repo 和公開網路。</p></div></div>
 <div class="say r"><img class="face" src="img/arale-explain.jpg" alt="阿拉蕾（攤手說明）"><div class="bubble"><div class="who">阿拉蕾<span>攤手說明</span></div><p>所以舊表的「威脅程度」「因應對策」是用什麼規則判斷的，我只能<strong>從三年的資料反推</strong>：什麼樣的情資被標成高、什麼樣的被寫成「持續觀察」。</p></div></div>
 <div class="say a"><img class="face" src="img/allan-scratch.jpg" alt="Allan 講師（抓頭）"><div class="bubble"><div class="who">Allan 講師<span>抓頭</span></div><p>那就是用猜的。</p></div></div>
 <div class="say r"><img class="face" src="img/arale-cry.jpg" alt="阿拉蕾（流淚）"><div class="bubble"><div class="who">阿拉蕾<span>流淚</span></div><p>用「有根據地猜」……但確實繞了一段路。</p></div></div>
@@ -1780,7 +1780,7 @@ n8n 弱點報導 The Hacker News https://thehackernews.com/2026/01/n8n-warns-of-
 <h3>三、技術實作內容</h3>
 <h4 class="sub">1. 開發動機</h4>
 <ul>
-<li><strong>原作業全靠人工</strong>：本機執行 bat 產生 Excel，再手動複製貼上到 Google Sheet；網站、看板、客戶專案頁都讀同一份 Sheet，每年換一份。</li>
+<li><strong>原作業半自動、靠人串接</strong>：在個人電腦上執行 bat，啟動一支 Python 程式上網抓取情資來源並比對，結果寫進本機 Excel 的當月工作表；再由人手動把當月資料複製貼到 Google Sheet。網站、看板、客戶專案頁都讀同一份 Sheet，每年換一份。程式只在個人電腦上、要有人記得去執行，貼上這一步也沒有紀錄。</li>
 <li><strong>新指引帶來新欄位</strong>：民國 115 年 11 月 6 日訂定的弱點處置期限評估指引，需要「已知被利用、能否自動化利用、技術影響程度、兩種處置期限」五個欄位。每月上百則情資，每則都要查 KEV、查 CVE 評估，人工填不完。</li>
 <li><strong>答案都有公開權威來源</strong>：CISA KEV、CVE 紀錄中 CISA 的 SSVC 評估、資安院與 TWCERT 警訊，適合交給程式比對。</li>
 <li><strong>限制</strong>：Excel 欄位不能變、要保留三年資料，且<strong>不能影響現有 Google Sheet</strong> 與相依系統（12 月初使用者要下載）。</li>
