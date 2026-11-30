@@ -146,6 +146,13 @@
  "CVE-2026-119977": {
   "designated": "3天"
  },
+ "CVE-2026-120382": {
+  "auto": true,
+  "dueInternal": "60天",
+  "duePublic": "3天",
+  "kev": false,
+  "total": true
+ },
  "CVE-2026-121653": {
   "auto": true,
   "dueInternal": "60天",
@@ -305,6 +312,13 @@
   "auto": true,
   "dueInternal": "60天",
   "duePublic": "3天",
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-99676": {
+  "auto": false,
+  "dueInternal": "待下次系統更新",
+  "duePublic": "14天",
   "kev": false,
   "total": true
  }

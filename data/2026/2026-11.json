@@ -34,7 +34,7 @@
     "cvss": 7.5
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "5d890917ea7f",
@@ -178,7 +178,7 @@
     "cvss": 8.4
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "7310b8647a89",
@@ -296,7 +296,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "8a66fd0403b8",
@@ -453,7 +453,7 @@
     "cvss": 7.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "79171d9fbb4c",
@@ -536,7 +536,7 @@
     "cvss": 7.5
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "de2c2fa273a9",
@@ -573,7 +573,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "38318aa3d88d",
@@ -702,7 +702,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "66c4e2d50f4d",
@@ -751,7 +751,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "f4015e67510b",
@@ -788,7 +788,7 @@
     "cvss": 7.5
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "ed28148c8831",
@@ -825,7 +825,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "6e2a714a549b",
@@ -885,7 +885,7 @@
     "cvss": 7.7
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "6a9644b1bc4f",
@@ -922,7 +922,7 @@
     "cvss": 9.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "35050bae6983",
@@ -971,7 +971,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "c55e0c8b9da4",
@@ -1008,7 +1008,7 @@
     "cvss": 9.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "82db99d2a2ba",
@@ -1045,7 +1045,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "04e0133f54a0",
@@ -1094,7 +1094,7 @@
     "cvss": 8.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a4d9adbb646c",
@@ -1143,7 +1143,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "973b729b76c4",
@@ -1180,7 +1180,7 @@
     "cvss": 7
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "ec3d91641617",
@@ -1286,7 +1286,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "e5c52dbf377c",
@@ -1335,7 +1335,7 @@
     "cvss": 8.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "5a28d1f3c2c7",
@@ -1442,7 +1442,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "1ea3333f80c7",
@@ -1479,7 +1479,7 @@
     "cvss": 10
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "46b7e8e89df2",
@@ -1585,7 +1585,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "29bd52eb85ce",
@@ -1634,7 +1634,7 @@
     "cvss": 8.6
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "d67d202e2f37",
@@ -1671,7 +1671,7 @@
     "cvss": 9
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "8f8cce5df3a6",
@@ -1708,7 +1708,7 @@
     "cvss": 9.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a9cf1fc5edb2",
@@ -1745,7 +1745,7 @@
     "cvss": 9
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "1a128f559d13",
@@ -1782,7 +1782,7 @@
     "cvss": 9.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "62c3d3ae39d6",
@@ -1819,7 +1819,7 @@
     "cvss": 9.3
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "84989b31d2fb",
@@ -1856,7 +1856,7 @@
     "cvss": 9.4
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a13f55641cab",
@@ -1893,7 +1893,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "c2a4b7f6043e",
@@ -2038,7 +2038,7 @@
     "cvss": 8.9
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "bdc3c720b3c8",
@@ -2075,7 +2075,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "0873f579d557",
@@ -2205,7 +2205,7 @@
     "cvss": 7.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "db97168622be",
@@ -2242,7 +2242,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "fa244a287e55",
@@ -2279,7 +2279,7 @@
     "cvss": 7.7
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "d5241bcf7ced",
@@ -2316,7 +2316,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "ff5353876b4d",
@@ -2365,7 +2365,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a4cce6aaac7a",
@@ -2426,7 +2426,7 @@
     "cvss": 8.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "0df38a884fb4",
@@ -2641,7 +2641,7 @@
     "cvss": 8.6
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "91faa39e8471",
@@ -2736,7 +2736,7 @@
     "cvss": 8.6
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a18c6bbeaa46",
@@ -2773,7 +2773,7 @@
     "cvss": 9
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "1fb6dc2c8c63",
@@ -2810,7 +2810,7 @@
     "cvss": 9.3
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "d70f6ba4b45b",
@@ -2847,7 +2847,7 @@
     "cvss": 9.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "c0f12d35a107",
@@ -2884,7 +2884,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "c59ae3b063ae",
@@ -2921,7 +2921,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "37da88603012",
@@ -2958,7 +2958,7 @@
     "cvss": 8.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "8eb2fc61784a",
@@ -3473,7 +3473,7 @@
     "cvss": 9.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "9ffc8519d01a",
@@ -3545,7 +3545,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "e0c9a29b4178",
@@ -3582,7 +3582,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a0009fa66470",
@@ -3619,7 +3619,7 @@
     "cvss": 8.1
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "85fa7c14d638",
@@ -3656,7 +3656,7 @@
     "cvss": 6.5
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "5eb7c29b5f2b",
@@ -3739,7 +3739,7 @@
     "cvss": 8.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "18a25495c37d",
@@ -3823,7 +3823,7 @@
     "note": "警訊發布後已列入 CISA KEV，期限依表一重新評估"
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "30396c971c94",
@@ -3908,7 +3908,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "619c42a7d021",
@@ -4085,7 +4085,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "f5f812099f67",
@@ -4194,7 +4194,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "30e4b1f251bb",
@@ -4232,7 +4232,7 @@
     "note": "警訊發布後已列入 CISA KEV，期限依表一重新評估"
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "cfcd8aa3b5fc",
@@ -4270,7 +4270,7 @@
     "note": "警訊發布後已列入 CISA KEV，期限依表一重新評估"
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "d33e33e55155",
@@ -4426,7 +4426,7 @@
   "countermeasure": "列入風險評鑑",
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；已知被利用；CVSS 最高 9.8 → 低",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a187acbaa011",
@@ -4464,7 +4464,7 @@
     "note": "警訊發布後已列入 CISA KEV，期限依表一重新評估"
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "2e015afdf23f",
@@ -4480,10 +4480,10 @@
   "countermeasure": "僅列入知識庫",
   "progress": "OK",
   "kev": "否",
-  "automatable": "是（推定）",
-  "impact": "完全控制（推定）",
-  "dueInternal": "60天",
-  "duePublic": "3天",
+  "automatable": "否",
+  "impact": "完全控制",
+  "dueInternal": "待下次系統更新",
+  "duePublic": "14天",
   "auto": false,
   "cves": [
    "CVE-2026-99676"
@@ -4492,16 +4492,17 @@
    {
     "cve": "CVE-2026-99676",
     "kev": "否",
-    "automatable": "是（推定）",
-    "impact": "完全控制（推定）",
-    "duePublic": "3天",
-    "dueInternal": "60天",
-    "source": "CVSS 推定",
-    "dueSource": "表一類型 5／13",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30",
+  "basis": "2026-11-30 弱點欄位依最新資料更新"
  },
  {
   "id": "a4123b6eab24",
@@ -4610,7 +4611,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "cf304052a231",
@@ -4659,7 +4660,7 @@
     "cvss": 9.2
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "d83a5d399e59",
@@ -4691,12 +4692,12 @@
     "impact": "完全控制",
     "duePublic": "3天",
     "dueInternal": "60天",
-    "source": "CISA SSVC",
-    "dueSource": "表一類型 5／13",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "59e37f358a6f",
@@ -4792,7 +4793,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "156195d6bed0",
@@ -4829,7 +4830,7 @@
     "cvss": 9.5
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "034100599bc1",
@@ -5106,7 +5107,7 @@
     "cvss": 8.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "db92797f2baf",
@@ -5155,7 +5156,7 @@
     "cvss": 9.8
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "4d5320911eb2",
@@ -5192,7 +5193,7 @@
     "cvss": 10
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a4cd61d0a057",
@@ -5252,7 +5253,7 @@
     "cvss": 8.6
    }
   ],
-  "assessed": "2026-11-26"
+  "assessed": "2026-11-30"
  },
  {
   "id": "40896914f392",
@@ -5341,7 +5342,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 D-Link；CVSS 最高 10 → 中",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "8f840ceebaab",
@@ -5377,7 +5378,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.1 → 現行不影響",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "501830781db5",
@@ -5413,7 +5414,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Office；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "c759ed3c0cc9",
@@ -5449,7 +5450,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 10 → 現行不影響",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "43996e8e7532",
@@ -5713,7 +5714,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 8.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "b7095c9f00e7",
@@ -5761,7 +5762,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "a522e27ce833",
@@ -5809,7 +5810,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、ESXi；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "86468fa7c9ca",
@@ -5845,7 +5846,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、ESXi；CVSS 最高 9.3 → 中",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "2b872519b7c6",
@@ -5881,7 +5882,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、vCenter；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "9c8d2856ba8b",
@@ -5917,7 +5918,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 PHP、WordPress；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-11-27"
+  "assessed": "2026-11-30"
  },
  {
   "id": "bf7f8c990062",
@@ -5962,5 +5963,99 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；無攻擊活動字詞 → 現行不影響",
   "auto": true,
   "assessed": "2026-11-29"
+ },
+ {
+  "id": "8f9a4c0627c5",
+  "date": "2026-11-30",
+  "source": "NICS",
+  "title": "Linux Kernel存在高風險安全漏洞(CVE-2026-99676)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/17d6bf7b-6911-4923-8690-3a8b7a7006de",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-99676"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-99676",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-11-30"
+ },
+ {
+  "id": "ef674ce21a1e",
+  "date": "2026-11-30",
+  "source": "NICS",
+  "title": "Synology DSM存在高風險安全漏洞(CVE-2026-120382)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/092c72db-c38f-4a11-8e55-1849da1d68c5",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-120382"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-120382",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Synology；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-11-30"
+ },
+ {
+  "id": "a71fd11d791d",
+  "date": "2026-11-30",
+  "source": "TWCERT",
+  "title": "Google行事曆邀請暗藏釣魚攻擊，多因子驗證仍難防帳號劫持",
+  "url": "https://www.twcert.org.tw/tw/cp-104-11504-5a391-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；含攻擊活動字詞 → 低",
+  "auto": true,
+  "assessed": "2026-11-30"
  }
 ]
