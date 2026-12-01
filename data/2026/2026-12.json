@@ -1,0 +1,210 @@
+[
+ {
+  "id": "af925a7727be",
+  "date": "2026-12-01",
+  "source": "ITHome",
+  "title": "【資安日報】12月1日，中華電信遭駭客利用AI攻擊，4.6萬筆抽獎個資疑遭未經授權存取",
+  "url": "https://www.ithome.com.tw/news/180920",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：安全事件情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-99362",
+   "CVE-2026-120705",
+   "CVE-2026-129243",
+   "CVE-2026-136716"
+  ],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：標題描述已發生的資安事件；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 4 個 CVE → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-02"
+ },
+ {
+  "id": "6e29a03052d6",
+  "date": "2026-12-01",
+  "source": "NICS",
+  "title": "Apache Tomcat存在高風險安全漏洞(CVE-2026-133325)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/074a1332-45e1-47ac-ac5c-bb41ec1bd4ec",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-133325"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-133325",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、Tomcat；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-02"
+ },
+ {
+  "id": "0ccf25b76b64",
+  "date": "2026-12-01",
+  "source": "NICS",
+  "title": "Microsoft Office Visio存在高風險安全漏洞(CVE-2026-112732)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/409f975a-be4f-477b-96ae-82d0f1329715",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-112732"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-112732",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Office；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-02"
+ },
+ {
+  "id": "cf98e9a1f168",
+  "date": "2026-12-01",
+  "source": "NICS",
+  "title": "Synology多項產品存在高風險安全漏洞(CVE-2026-123007)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/182513be-1366-40ee-93c7-77601fa145ff",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-123007"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-123007",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.2
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 F5、NGINX、Synology；CVSS 最高 9.2 → 中",
+  "auto": true,
+  "assessed": "2026-12-02"
+ },
+ {
+  "id": "06b2a17c8d80",
+  "date": "2026-12-01",
+  "source": "NICS",
+  "title": "VMware多項產品存在4項高風險安全漏洞(CVE-2026-123903與CVE-2026-123910至CVE-2026-123912)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/3542bd00-635b-4f13-b9a2-9af46587e461",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-123903",
+   "CVE-2026-123910",
+   "CVE-2026-123912",
+   "CVE-2026-123911"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-123903",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-123910",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-123912",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-123911",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、ESXi、vCenter；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-02"
+ }
+]
