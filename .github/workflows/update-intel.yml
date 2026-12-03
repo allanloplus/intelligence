@@ -26,7 +26,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      # Always start from the newest main: a queued or re-run job would otherwise check out the
+      # commit it was triggered on and fail to push once another run has saved new data.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -40,7 +44,10 @@ jobs:
           git config user.name "intel-bot"
           git config user.email "intel-bot@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || (git commit -m "情資自動更新 $(TZ=Asia/Taipei date +%F)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "情資自動更新 $(TZ=Asia/Taipei date +%F)"
+          # If main moved while this job ran, replay our commit on top of it once before giving up.
+          git push || (git pull --rebase origin main && git push)
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

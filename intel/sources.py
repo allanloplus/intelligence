@@ -31,6 +31,8 @@ def parse_date(s, tz_hours):
 
 def fetch_rss(src, tz):
     root = ET.fromstring(http_text(src["url"]).lstrip().encode("utf-8"))
+    if root.find(".//item") is None:
+        raise ValueError("feed returned no items at all")
     must = re.compile(src["title_must_match"]) if src.get("title_must_match") else None
     out = []
     for it in root.iter("item"):
@@ -99,7 +101,9 @@ def fetch_all(cfg):
             for g in got:
                 if src.get("category"):
                     g["category"] = src["category"]
-            if not got:
+            # A title-filtered feed (e.g. only the daily digest out of all site news) is legitimately
+            # empty when the digest has not been published yet or has rolled off the feed.
+            if not got and not src.get("title_must_match"):
                 errors.append(f"{label}: 0 items (layout may have changed)")
             items += got
         except Exception as e:
