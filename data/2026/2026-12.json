@@ -280,5 +280,27 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；含攻擊活動字詞 → 低",
   "auto": true,
   "assessed": "2026-12-02"
+ },
+ {
+  "id": "1cfaefbfa1cd",
+  "date": "2026-12-03",
+  "source": "TechNews",
+  "title": "Microsoft Store 驚見四款惡意 App，偽裝雙重要素驗證工具暗藏後門",
+  "url": "https://infosecu.technews.tw/2026/12/03/fake-2fa-and-ai-apps-on-microsoft-store-found-hiding-backdoors/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 Microsoft；含攻擊活動字詞 → 中",
+  "auto": true,
+  "assessed": "2026-12-03"
  }
 ]
