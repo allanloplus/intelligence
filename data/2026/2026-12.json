@@ -424,5 +424,27 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；無攻擊活動字詞 → 現行不影響",
   "auto": true,
   "assessed": "2026-12-06"
+ },
+ {
+  "id": "67611fdac447",
+  "date": "2026-12-07",
+  "source": "TechNews",
+  "title": "駭客攻擊忙善後，日軟體商 WHI 取消首次公開募股",
+  "url": "https://infosecu.technews.tw/2026/12/07/bain-backed-software-firm-whi-pulls-ipo-after-cyberattack/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；含攻擊活動字詞 → 低",
+  "auto": true,
+  "assessed": "2026-12-07"
  }
 ]
