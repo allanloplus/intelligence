@@ -208,6 +208,150 @@
   "assessed": "2026-12-02"
  },
  {
+  "id": "fcae49da0dff",
+  "date": "2026-12-01",
+  "source": "TWCERT",
+  "title": "Android 平台的 react-native-pure-jwt 套件存在重大資安漏洞(CVE-2026-138378)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11521-5600a-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-138378"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-138378",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.1
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Android；CVSS 最高 9.1 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "33cd540f07fd",
+  "date": "2026-12-01",
+  "source": "TWCERT",
+  "title": "Apache Tomcat存在高風險安全漏洞(CVE-2026-133325)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11518-1b5b5-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-133325"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-133325",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、Tomcat；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "9de1ee2b0bf0",
+  "date": "2026-12-01",
+  "source": "TWCERT",
+  "title": "RealVNC 存在重大資安漏洞(CVE-2026-137738)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11520-9020b-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-137738"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-137738",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Android、iOS、Linux；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "e2579dbef706",
+  "date": "2026-12-01",
+  "source": "TWCERT",
+  "title": "Synology多項產品存在高風險安全漏洞(CVE-2026-123007)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11519-e70ad-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-123007"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-123007",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.2
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 F5、NGINX、Synology；CVSS 最高 9.2 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
   "id": "d2f1973a2774",
   "date": "2026-12-01",
   "source": "TechNews",
@@ -260,6 +404,114 @@
   "assessed": "2026-12-03"
  },
  {
+  "id": "ffd60f399439",
+  "date": "2026-12-02",
+  "source": "TWCERT",
+  "title": "Linux Kernel存在重大資安漏洞(CVE-2026-100051)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11522-9eaec-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-100051"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-100051",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "ae54cd999f94",
+  "date": "2026-12-02",
+  "source": "TWCERT",
+  "title": "NPM套件mysql2存在重大資安漏洞(CVE-2026-139877)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11523-bc10f-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-139877"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-139877",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.1
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 MySQL；CVSS 最高 9.1 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "908a6a15c725",
+  "date": "2026-12-02",
+  "source": "TWCERT",
+  "title": "SonicWall 針對Linux Kernel TCP 漏洞(CVE-2026-98432)評估旗下受影響產品",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11524-bf25c-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-98432"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-98432",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "警訊公布期限",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall、Linux；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
   "id": "073101960621",
   "date": "2026-12-02",
   "source": "TechNews",
@@ -307,6 +559,246 @@
   "basis": "類別：標題描述已發生的資安事件；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 3 個 CVE → 現行不影響",
   "auto": true,
   "assessed": "2026-12-03"
+ },
+ {
+  "id": "77dfebd39311",
+  "date": "2026-12-03",
+  "source": "TWCERT",
+  "title": "11/23至11/29 Known Exploited Vulnerabilities Catalog(KEV)週報",
+  "url": "https://www.twcert.org.tw/tw/cp-168-11517-10334-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2023-25914",
+   "CVE-2023-25915",
+   "CVE-2025-41450",
+   "CVE-2026-132165",
+   "CVE-2026-136716",
+   "CVE-2026-103406",
+   "CVE-2026-131914",
+   "CVE-2026-133275",
+   "CVE-2026-133324",
+   "CVE-2026-133303",
+   "CVE-2026-133311",
+   "CVE-2026-133323",
+   "CVE-2026-134624",
+   "CVE-2026-132224",
+   "CVE-2026-120705",
+   "CVE-2026-129243",
+   "CVE-2026-133968",
+   "CVE-2026-133469"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2023-25914",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 8.8
+   },
+   {
+    "cve": "CVE-2023-25915",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 9.9
+   },
+   {
+    "cve": "CVE-2025-41450",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 4／12",
+    "cvss": 8.2
+   },
+   {
+    "cve": "CVE-2026-132165",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 8.1
+   },
+   {
+    "cve": "CVE-2026-136716",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-103406",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-131914",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-133275",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 2／10",
+    "cvss": 5.3
+   },
+   {
+    "cve": "CVE-2026-133324",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 2／10",
+    "cvss": 5.3
+   },
+   {
+    "cve": "CVE-2026-133303",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 9
+   },
+   {
+    "cve": "CVE-2026-133311",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 4／12",
+    "cvss": 5.9
+   },
+   {
+    "cve": "CVE-2026-133323",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 10
+   },
+   {
+    "cve": "CVE-2026-134624",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-132224",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 7.1
+   },
+   {
+    "cve": "CVE-2026-120705",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 2／10",
+    "cvss": 8.6
+   },
+   {
+    "cve": "CVE-2026-129243",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 2／10",
+    "cvss": 8.8
+   },
+   {
+    "cve": "CVE-2026-133968",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-133469",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；已知被利用；CVSS 最高 10 → 低",
+  "auto": true,
+  "assessed": "2026-12-08"
  },
  {
   "id": "1cfaefbfa1cd",
@@ -424,6 +916,525 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；無攻擊活動字詞 → 現行不影響",
   "auto": true,
   "assessed": "2026-12-06"
+ },
+ {
+  "id": "e52ac1254821",
+  "date": "2026-12-07",
+  "source": "ITHome",
+  "title": "【資安日報】12月7日，上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+  "url": "https://www.ithome.com.tw/news/181076",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：安全建議和指南",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-127148",
+   "CVE-2026-58072",
+   "CVE-2026-58073"
+  ],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：標題含指引／建議字詞；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 3 個 CVE；涉及國內 → 低",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "8ea5436ad1ff",
+  "date": "2026-12-07",
+  "source": "NICS",
+  "title": "D-Link R32路由器存在高風險安全漏洞(CVE-2026-136823)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/ac58151f-ba63-4b7e-b0b1-007d3e2ec35d",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-136823"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-136823",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 D-Link；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "6abe649fc9c7",
+  "date": "2026-12-07",
+  "source": "NICS",
+  "title": "Linux Kernel存在高風險安全漏洞(CVE-2026-99362)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/c75a9677-2b55-4027-8102-3d7514b0067a",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-99362"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-99362",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "de60c84172df",
+  "date": "2026-12-07",
+  "source": "NICS",
+  "title": "德瑞數位科技智能入口網存在2項高風險安全漏洞(CVE-2026-137705與CVE-2026-137706)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/23a2bcb9-6337-4110-ad5e-3f988887d185",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-137705",
+   "CVE-2026-137706"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-137705",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 6／14",
+    "cvss": 8.7
+   },
+   {
+    "cve": "CVE-2026-137706",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "f84042942fa8",
+  "date": "2026-12-07",
+  "source": "NICS",
+  "title": "昌佳企業財產管理資訊系統存在2項高風險安全漏洞(CVE-2026-138650與CVE-2026-138651)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/9a5c794a-c35d-46b7-a7b4-455b08018333",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-138650",
+   "CVE-2026-138651"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-138650",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   },
+   {
+    "cve": "CVE-2026-138651",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 8.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "62df136cb521",
+  "date": "2026-12-07",
+  "source": "TWCERT",
+  "title": "D-Link DIR-505存在重大資安漏洞(CVE-2026-144884)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11526-fae25-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-144884"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-144884",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 D-Link；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "b57b75313dd0",
+  "date": "2026-12-07",
+  "source": "TWCERT",
+  "title": "HPE 的 Central On-Premises (COP) 存在2個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11525-0a049-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-137285",
+   "CVE-2026-137286"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-137285",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   },
+   {
+    "cve": "CVE-2026-137286",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 HPE；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "c503f6204ec7",
+  "date": "2026-12-07",
+  "source": "TWCERT",
+  "title": "Microsoft Azure API Management 存在重大資安漏洞(CVE-2026-139934)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11527-143fd-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-139934"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-139934",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Azure；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "fc2c28d56ab4",
+  "date": "2026-12-07",
+  "source": "TWCERT",
+  "title": "Ruby on Rails 的 activity_notification套件存在重大資安漏洞(CVE-2026-77432)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11531-f38e3-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-77432"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-77432",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.3
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.3 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "2e239d2c2825",
+  "date": "2026-12-07",
+  "source": "TWCERT",
+  "title": "Synology CMS 存在6個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11529-81a8d-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-18919",
+   "CVE-2026-19214",
+   "CVE-2026-19215",
+   "CVE-2026-19216",
+   "CVE-2026-13660",
+   "CVE-2026-16549"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-18919",
+    "kev": "否",
+    "automatable": "否（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   },
+   {
+    "cve": "CVE-2026-19214",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   },
+   {
+    "cve": "CVE-2026-19215",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   },
+   {
+    "cve": "CVE-2026-19216",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   },
+   {
+    "cve": "CVE-2026-13660",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "部分控制",
+    "duePublic": "60天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 8／16",
+    "cvss": 9.6
+   },
+   {
+    "cve": "CVE-2026-16549",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Synology；CVSS 最高 9.9 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "9e1e1764f3b7",
+  "date": "2026-12-07",
+  "source": "TWCERT",
+  "title": "Synology MailPlus Server存在重大資安漏洞(CVE-2026-13136)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11530-1954a-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-13136"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-13136",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Synology；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
+ },
+ {
+  "id": "bb5a53751d19",
+  "date": "2026-12-07",
+  "source": "TWCERT",
+  "title": "Zimbra Collaboration Suite OnlyOffice 存在重大資安漏洞(CVE-2026-93646)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11528-ab7bc-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-93646"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-93646",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Office；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-08"
  },
  {
   "id": "67611fdac447",

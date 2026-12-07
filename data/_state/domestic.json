@@ -307,6 +307,31 @@
   "kev": false,
   "total": true
  },
+ "CVE-2026-136823": {
+  "auto": true,
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-137705": {
+  "auto": true,
+  "kev": false,
+  "total": false
+ },
+ "CVE-2026-137706": {
+  "auto": false,
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-138650": {
+  "auto": false,
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-138651": {
+  "auto": false,
+  "kev": false,
+  "total": true
+ },
  "CVE-2026-19868": {
   "designated": "14天"
  },
@@ -354,6 +379,11 @@
   "auto": true,
   "dueInternal": "60天",
   "duePublic": "3天",
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-99362": {
+  "auto": true,
   "kev": false,
   "total": true
  },
