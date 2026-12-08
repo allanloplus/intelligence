@@ -332,6 +332,11 @@
   "kev": false,
   "total": true
  },
+ "CVE-2026-139281": {
+  "auto": true,
+  "kev": false,
+  "total": false
+ },
  "CVE-2026-19868": {
   "designated": "14天"
  },
