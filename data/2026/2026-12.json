@@ -1529,6 +1529,78 @@
   "assessed": "2026-12-09"
  },
  {
+  "id": "979baeecc7cc",
+  "date": "2026-12-08",
+  "source": "TWCERT",
+  "title": "Exchange Server Outlook Web Access存在重大資安漏洞(CVE-2026-145693)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11545-34a9d-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-145693"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-145693",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 9.3
+   }
+  ],
+  "kev": "是",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "14天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Exchange；已知被利用；CVSS 最高 9.3 → 高",
+  "auto": true,
+  "assessed": "2026-12-09"
+ },
+ {
+  "id": "b16142b7ddf7",
+  "date": "2026-12-08",
+  "source": "TWCERT",
+  "title": "TeamViewer存在重大資安漏洞(CVE-2026-125690)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11546-9656b-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-125690"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-125690",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Android、iOS、Linux；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-09"
+ },
+ {
   "id": "82aa40751e75",
   "date": "2026-12-08",
   "source": "TechNews",
@@ -1549,6 +1621,219 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 Android；含攻擊活動字詞 → 中",
   "auto": true,
   "assessed": "2026-12-08"
+ },
+ {
+  "id": "b0e1a02b6778",
+  "date": "2026-12-09",
+  "source": "ITHome",
+  "title": "【資安日報】12月9日，韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+  "url": "https://www.ithome.com.tw/news/181161",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-136858",
+   "CVE-2026-120171",
+   "CVE-2026-120164",
+   "CVE-2026-133354",
+   "CVE-2026-24224",
+   "CVE-2026-130526",
+   "CVE-2026-67269",
+   "CVE-2026-76112",
+   "CVE-2026-63688"
+  ],
+  "kev": "無 CVE 編號",
+  "automatable": "無 CVE 編號",
+  "impact": "無 CVE 編號",
+  "duePublic": "無 CVE 編號",
+  "dueInternal": "無 CVE 編號",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 9 個 CVE；CVSS 最高 10 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-09"
+ },
+ {
+  "id": "b8033cf5c5fc",
+  "date": "2026-12-09",
+  "source": "TWCERT",
+  "title": "ARTEX存在重大資安漏洞(CVE-2026-145659)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11547-18e18-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-145659"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-145659",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-09"
+ },
+ {
+  "id": "be1e75046c50",
+  "date": "2026-12-09",
+  "source": "TWCERT",
+  "title": "Ivanti ITSM 存在重大4個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11550-98ec2-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-126124",
+   "CVE-2026-126125",
+   "CVE-2026-126126",
+   "CVE-2026-126127"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-126124",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   },
+   {
+    "cve": "CVE-2026-126125",
+    "kev": "否",
+    "automatable": "否（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   },
+   {
+    "cve": "CVE-2026-126126",
+    "kev": "否",
+    "automatable": "否（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   },
+   {
+    "cve": "CVE-2026-126127",
+    "kev": "否",
+    "automatable": "否（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Ivanti；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-09"
+ },
+ {
+  "id": "0f816eadf64d",
+  "date": "2026-12-09",
+  "source": "TWCERT",
+  "title": "Ivanti Virtual Traffic Manager 存在重大資安漏洞(CVE-2026-141275)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11549-9ee5b-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-141275"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-141275",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Ivanti；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-09"
+ },
+ {
+  "id": "b5bf0f23e901",
+  "date": "2026-12-09",
+  "source": "TWCERT",
+  "title": "TRENDnet 的 TEW-751DR 與 TEW-733GR存在重大資安漏洞(CVE-2026-138004)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11548-f6d79-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-138004"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-138004",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 10 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-09"
  },
  {
   "id": "97a284bebbe4",
