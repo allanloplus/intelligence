@@ -2857,5 +2857,41 @@
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
   "assessed": "2026-12-11"
+ },
+ {
+  "id": "9842c284ea3f",
+  "date": "2026-12-11",
+  "source": "TechNews",
+  "title": "微軟 NemesIIS 重大漏洞修補發布不到一天，就有 200 家企業遭駭",
+  "url": "https://infosecu.technews.tw/2026/12/11/microsoft-nemesiis-critical-vulnerability-patch-200-enterprises-hacked/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-142748",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
  }
 ]
