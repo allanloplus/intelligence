@@ -1529,6 +1529,102 @@
   "assessed": "2026-12-10"
  },
  {
+  "id": "54bcb5743523",
+  "date": "2026-12-08",
+  "source": "TWCERT",
+  "title": "11/30至12/6 Known Exploited Vulnerabilities Catalog(KEV)週報",
+  "url": "https://www.twcert.org.tw/tw/cp-168-11572-3dadb-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-87887",
+   "CVE-2026-139934",
+   "CVE-2026-80325",
+   "CVE-2026-80326",
+   "CVE-2026-61500",
+   "CVE-2026-125160"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-139934",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-87887",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 2／10",
+    "cvss": 7.5
+   },
+   {
+    "cve": "CVE-2026-80325",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-80326",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-61500",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-125160",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 4／12",
+    "cvss": 6.3
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；已知被利用；CVSS 最高 9.8 → 低",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
   "id": "979baeecc7cc",
   "date": "2026-12-08",
   "source": "TWCERT",
@@ -1858,6 +1954,431 @@
   "assessed": "2026-12-09"
  },
  {
+  "id": "0b4be4e1b4a8",
+  "date": "2026-12-10",
+  "source": "ITHome",
+  "title": "【資安日報】12月10日，IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意",
+  "url": "https://www.ithome.com.tw/news/181205",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-142748",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "cves_other": [
+   "CVE-2026-145705",
+   "CVE-2026-145693",
+   "CVE-2026-108144"
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 Windows；資安日報：以標題頭條新聞評估，同日另提及 3 個 CVE；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "1b0ce9553754",
+  "date": "2026-12-10",
+  "source": "NICS",
+  "title": "Microsoft Azure API Management存在高風險安全漏洞(CVE-2026-139934)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/ee7ac002-5da5-4647-b8c9-5cabb3e9831f",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-139934"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-139934",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Azure；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "ca597dc087c3",
+  "date": "2026-12-10",
+  "source": "NICS",
+  "title": "Zimbra Collaboration Suite存在高風險安全漏洞(CVE-2026-93646)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/ea5b974b-bdab-44db-9006-95ff7f6a3d8d",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-93646"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-93646",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Office；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "88a7554e1606",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Apache HTTP Server 存在3個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11571-b3d2d-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-137827",
+   "CVE-2026-130807",
+   "CVE-2026-121991"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-137827",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-130807",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-121991",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 6／14",
+    "cvss": 5.3
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "0949ab1246cd",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Cisco Secure Email Gateway 存在重大資安漏洞(CVE-2026-131530)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11566-924f1-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-131530"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-131530",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 6.5
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Cisco；已知被利用；CVSS 最高 6.5 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "1bfed2c7485f",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "FortiAuthenticator 存在重大資安漏洞(CVE-2026-149138)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11563-71640-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-149138"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-149138",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.1
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.1 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "ffe4ba997808",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "FortiManager 和 FortiAnalyzer 存在重大資安漏洞(CVE-2026-147577)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11567-de6cf-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-147577"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-147577",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.6
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；已知被利用；CVSS 最高 9.6 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "64beec4d365b",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "FortiManager、FortiAnalyzer、FortiManager Cloud 和 FortiAnalyzer Cloud 存在重大資安漏洞(CVE-2026-149137)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11568-4b9f1-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-149137"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-149137",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "5280eb7cd351",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Fortinet旗下FortiWeb存在重大資安漏洞(CVE-2026-142383)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11569-4eb38-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-142383"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-142383",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "cde69aa37a4a",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Linux Kernel存在高風險安全漏洞(CVE-2026-139281)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11554-467ff-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-139281"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-139281",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 6／14",
+    "cvss": 9.1
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "部分控制",
+  "duePublic": "14天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.1 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "b61d0612ca32",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Linux Kernel存在高風險安全漏洞(CVE-2026-99362)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11555-f84fa-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-99362"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-99362",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
   "id": "8ef12953710a",
   "date": "2026-12-10",
   "source": "TWCERT",
@@ -1892,5 +2413,449 @@
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
   "assessed": "2026-12-10"
+ },
+ {
+  "id": "9cdd89f82731",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Microsoft Exchange Server 存在2個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11557-962b0-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-118158",
+   "CVE-2026-132575"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-118158",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-132575",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Exchange；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "191508ede784",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "NVIDIA CUDA-Quantum 存在重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11553-fb12a-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-24224"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-24224",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "9427b71e646b",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "OpenSSL 的 ECH（Encrypted Client Hello）存在重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11552-66d17-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-120665"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-120665",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 OpenSSL；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "ebb4fbff065d",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "SAP針對旗下多款產品發布重大資安公告",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11562-5f119-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-120161",
+   "CVE-2026-120172",
+   "CVE-2026-120166",
+   "CVE-2026-40477",
+   "CVE-2026-109795",
+   "CVE-2026-120164",
+   "CVE-2026-120171"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-120161",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9
+   },
+   {
+    "cve": "CVE-2026-120172",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 6／14",
+    "cvss": 9.1
+   },
+   {
+    "cve": "CVE-2026-120166",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.6
+   },
+   {
+    "cve": "CVE-2026-40477",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.1
+   },
+   {
+    "cve": "CVE-2026-109795",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   },
+   {
+    "cve": "CVE-2026-120164",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 10
+   },
+   {
+    "cve": "CVE-2026-120171",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 SAP；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "3c4340ff9635",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Windows App 遠端桌面用戶端存在重大資安漏洞(CVE-2026-109470)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11560-a5aa1-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-109470"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-109470",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.6
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows；CVSS 最高 9.6 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "1334d2b184e1",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Windows DNS 存在重大資安漏洞(CVE-2026-122851)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11559-85c44-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-122851"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-122851",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Windows；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "2e433f022857",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "Windows 版 OpenSSH 存在重大資安漏洞(CVE-2026-125570)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11558-7ca02-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-125570"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-125570",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Windows、OpenSSH；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "0f41960723ca",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "因應微軟IIS/ASP.NET重大遠端程式碼執行漏洞(CVE-2026-142748)，資安院呼籲各界儘速盤點並完成安全性更新",
+  "url": "https://www.twcert.org.tw/tw/cp-104-11573-5a952-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-142748",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "98ecaa0aafa0",
+  "date": "2026-12-10",
+  "source": "TWCERT",
+  "title": "微軟網站伺服器IIS底層的Windows核心HTTP驅動程式存在重大資安漏洞(CVE-2026-145705)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11570-e402a-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-145705"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-145705",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 6／14",
+    "cvss": 7.5
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "部分控制",
+  "duePublic": "14天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；CVSS 最高 7.5 → 中",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "ee95fe1bc1d3",
+  "date": "2026-12-10",
+  "source": "TechNews",
+  "title": "微軟公布重大安全漏洞，資安署籲機關與企業盡速更新",
+  "url": "https://infosecu.technews.tw/2026/12/10/microsoft-discloses-major-security-vulnerability/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-142748"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-142748",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
  }
 ]

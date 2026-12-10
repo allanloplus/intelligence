@@ -337,6 +337,11 @@
   "kev": false,
   "total": false
  },
+ "CVE-2026-139934": {
+  "auto": true,
+  "kev": true,
+  "total": true
+ },
  "CVE-2026-19868": {
   "designated": "14天"
  },
@@ -378,6 +383,11 @@
   "dueInternal": "3天",
   "duePublic": "3天",
   "kev": true,
+  "total": true
+ },
+ "CVE-2026-93646": {
+  "auto": true,
+  "kev": false,
   "total": true
  },
  "CVE-2026-98432": {
