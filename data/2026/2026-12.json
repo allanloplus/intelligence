@@ -2859,6 +2859,203 @@
   "assessed": "2026-12-11"
  },
  {
+  "id": "b68bb2a638bf",
+  "date": "2026-12-11",
+  "source": "ITHome",
+  "title": "【資安日報】12月11日，中國駭客濫用AI滲透測試框架ARTEX的攻擊規模擴大至近300個組織",
+  "url": "https://www.ithome.com.tw/news/181240",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-105519",
+   "CVE-2026-0342",
+   "CVE-2026-147577",
+   "CVE-2026-145717",
+   "CVE-2026-142748"
+  ],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 5 個 CVE；含攻擊活動字詞 → 低",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "fd8e7277a5f4",
+  "date": "2026-12-11",
+  "source": "NICS",
+  "title": "Microsoft IIS存在高風險安全漏洞(CVE-2026-105519)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/a381a48c-fa86-4de6-8ea6-d3699eb53d18",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-105519"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-105519",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 3／11",
+    "cvss": 8.1
+   }
+  ],
+  "kev": "是",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "14天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；已知被利用；CVSS 最高 8.1 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "61909ad410ee",
+  "date": "2026-12-11",
+  "source": "TWCERT",
+  "title": "Microsoft IIS存在高風險安全漏洞(CVE-2026-105519)，請儘速確認並進行",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11574-3b5d2-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-105519",
+   "CVE-2026-137827",
+   "CVE-2026-130807",
+   "CVE-2026-121991"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-105519",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 3／11",
+    "cvss": 8.1
+   },
+   {
+    "cve": "CVE-2026-137827",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-130807",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-121991",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 6／14",
+    "cvss": 5.3
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "14天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Apache；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
+  "id": "0fb779476ab1",
+  "date": "2026-12-11",
+  "source": "TWCERT",
+  "title": "微軟IIS相關元件修補3個資安漏洞，其中2個已遭攻擊利用，籲儘速完成更新",
+  "url": "https://www.twcert.org.tw/tw/cp-104-11575-fc726-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-142748",
+   "CVE-2026-145705",
+   "CVE-2026-105519"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-105519",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 3／11",
+    "cvss": 8.1
+   },
+   {
+    "cve": "CVE-2026-142748",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-145705",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 6／14",
+    "cvss": 7.5
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-11"
+ },
+ {
   "id": "9842c284ea3f",
   "date": "2026-12-11",
   "source": "TechNews",
