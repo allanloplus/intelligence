@@ -3090,5 +3090,27 @@
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
   "assessed": "2026-12-11"
+ },
+ {
+  "id": "d0f4f4d6d66a",
+  "date": "2026-12-13",
+  "source": "TechNews",
+  "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
+  "url": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；無攻擊活動字詞 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-14"
  }
 ]
