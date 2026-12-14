@@ -3112,5 +3112,102 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；無攻擊活動字詞 → 現行不影響",
   "auto": true,
   "assessed": "2026-12-14"
+ },
+ {
+  "id": "599a7eddd708",
+  "date": "2026-12-14",
+  "source": "ITHome",
+  "title": "【資安日報】12月14日，中國駭客於北美和歐洲從事網路間諜活動，在NetScaler植入惡意開機啟動工具",
+  "url": "https://www.ithome.com.tw/news/181281",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-140097"
+  ],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 1 個 CVE；含攻擊活動字詞 → 低",
+  "auto": true,
+  "assessed": "2026-12-14"
+ },
+ {
+  "id": "562a0bc651e7",
+  "date": "2026-12-14",
+  "source": "TWCERT",
+  "title": "HAProxy OpenManager 存在重大資安漏洞(CVE-2026-93415)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11584-577f3-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-93415"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-93415",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-14"
+ },
+ {
+  "id": "73febcbf7f06",
+  "date": "2026-12-14",
+  "source": "TWCERT",
+  "title": "WAVLINK 的 WL-WN570HA1-B 及 WL-WN570HA2 存在重大資安漏洞 (CVE-2026-150421)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11586-97a11-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-150421"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-150421",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 10 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-14"
  }
 ]
