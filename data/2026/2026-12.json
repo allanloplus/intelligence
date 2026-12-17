@@ -2803,24 +2803,24 @@
   "cve_detail": [
    {
     "cve": "CVE-2026-145705",
-    "kev": "否",
+    "kev": "是",
     "automatable": "是",
     "impact": "部分控制",
-    "duePublic": "14天",
-    "dueInternal": "60天",
+    "duePublic": "3天",
+    "dueInternal": "14天",
     "source": "CISA SSVC",
-    "dueSource": "表一類型 6／14",
+    "dueSource": "表一類型 2／10",
     "cvss": 7.5
    }
   ],
-  "kev": "否",
+  "kev": "是",
   "automatable": "是",
   "impact": "部分控制",
-  "duePublic": "14天",
-  "dueInternal": "60天",
+  "duePublic": "3天",
+  "dueInternal": "14天",
   "severity": "中",
   "countermeasure": "技術預防和檢測控制",
-  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；CVSS 最高 7.5 → 中",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；CVSS 最高 7.5 → 中；2026-12-17 弱點欄位依最新資料更新",
   "auto": true,
   "assessed": "2026-12-17"
  },
@@ -3036,13 +3036,13 @@
    },
    {
     "cve": "CVE-2026-145705",
-    "kev": "否",
+    "kev": "是",
     "automatable": "是",
     "impact": "部分控制",
-    "duePublic": "14天",
-    "dueInternal": "60天",
+    "duePublic": "3天",
+    "dueInternal": "14天",
     "source": "CISA SSVC",
-    "dueSource": "表一類型 6／14",
+    "dueSource": "表一類型 2／10",
     "cvss": 7.5
    }
   ],
@@ -4211,6 +4211,76 @@
   "severity": "高",
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 趨勢科技；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "6bb6f7e9d4f2",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "Oracle Database Server 存在重大資安漏洞 (CVE-2026-127507)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11592-1c76c-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-127507",
+   "CVE-2026-12750"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-127507",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-12750",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "部分控制",
+    "duePublic": "60天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 8／16",
+    "cvss": 6.4
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Oracle；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "f49be61d1334",
+  "date": "2026-12-17",
+  "source": "TechNews",
+  "title": "假裝幫你修電腦、實際刪光硬碟！惡意程式偽裝 Windows 磁碟檢查",
+  "url": "https://infosecu.technews.tw/2026/12/17/randreaper/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 Windows；含攻擊活動字詞 → 中",
   "auto": true,
   "assessed": "2026-12-17"
  }
