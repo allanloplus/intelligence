@@ -4215,6 +4215,216 @@
   "assessed": "2026-12-17"
  },
  {
+  "id": "c7f654c1ed62",
+  "date": "2026-12-17",
+  "source": "ITHome",
+  "title": "【資安日報】12月17日，法國財政部國庫總署遭駭，攻擊者利用微軟重大漏洞入侵，部分資訊服務已預防性下線",
+  "url": "https://www.ithome.com.tw/news/181431",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-127507",
+   "CVE-2026-52910",
+   "CVE-2026-145930",
+   "CVE-2026-123903",
+   "CVE-2026-142119",
+   "CVE-2026-131524"
+  ],
+  "kev": "無 CVE 編號",
+  "automatable": "無 CVE 編號",
+  "impact": "無 CVE 編號",
+  "duePublic": "無 CVE 編號",
+  "dueInternal": "無 CVE 編號",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；資安日報：以標題頭條新聞評估，同日另提及 6 個 CVE；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "4da4b86b1fe7",
+  "date": "2026-12-17",
+  "source": "NICS",
+  "title": "F5 BIG-IP APM存在高風險安全漏洞(CVE-2026-145717)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/6e438c7d-c96e-41cb-bdfe-46384b10f630",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-145717"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-145717",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 F5；已知被利用；CVSS 最高 9.8 → 高",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "57e428dac700",
+  "date": "2026-12-17",
+  "source": "NICS",
+  "title": "Oracle Database Server存在高風險安全漏洞(CVE-2026-127507)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/5bf9474d-c362-475f-8edb-edd215462b00",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-127507"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-127507",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Oracle；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "108ef8c8d5c0",
+  "date": "2026-12-17",
+  "source": "NICS",
+  "title": "Red Hat OpenShift Container Platform存在高風險安全漏洞(CVE-2026-133354)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/513605e9-89f6-434f-bab5-167ee935c111",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-133354"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-133354",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Kubernetes；CVSS 最高 9.9 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "5d05d8ba6512",
+  "date": "2026-12-17",
+  "source": "NICS",
+  "title": "微軟多項產品存在高風險安全漏洞(CVE-2026-118148)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/f1620d3f-d80e-4c23-871a-d3481bcfd419",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-118148"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-118148",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；CVSS 最高 8.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "172f431c1ca9",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "Cisco Secure Firewall 存在重大資安漏洞 (CVE-2026-131524)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11598-34ff1-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-131524",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 10
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Cisco；已知被利用；CVSS 最高 10 → 高",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
   "id": "6bb6f7e9d4f2",
   "date": "2026-12-17",
   "source": "TWCERT",
@@ -4259,6 +4469,316 @@
   "severity": "中",
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Oracle；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "e34c86b2daaf",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "Oracle發布12月例行更新",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11601-076c2-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "無 CVE 編號",
+  "automatable": "無 CVE 編號",
+  "impact": "無 CVE 編號",
+  "duePublic": "無 CVE 編號",
+  "dueInternal": "無 CVE 編號",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Oracle、SAP → 低",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "4f8b893fdf24",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "Red Hat Ansible Automation Platform 中存在重大資安漏洞 (CVE-2026-151681)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11595-7998b-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-151681"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-151681",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "561236363f93",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "Red Hat OpenShift Container Platform存在高風險安全漏洞(CVE-2026-133354)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11600-30651-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-133354"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-133354",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Kubernetes；CVSS 最高 9.9 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "65690f26d114",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "Veeam ONE 13.1存在2個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11597-78283-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-107670",
+   "CVE-2026-107668"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-107670",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-107668",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.3
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Veeam；CVSS 最高 9.3 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "8de79e2ef157",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "Veeam旗下Veeam Backup & Replication 存在6個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11596-cd3ef-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-87904",
+   "CVE-2026-93025",
+   "CVE-2026-93027",
+   "CVE-2026-105479",
+   "CVE-2026-108144",
+   "CVE-2026-108145"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-87904",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.4
+   },
+   {
+    "cve": "CVE-2026-93025",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.4
+   },
+   {
+    "cve": "CVE-2026-93027",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.4
+   },
+   {
+    "cve": "CVE-2026-105479",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-108144",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.5
+   },
+   {
+    "cve": "CVE-2026-108145",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.4
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Linux、Veeam；CVSS 最高 9.5 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "38131a0ee293",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "WordPress 的 Front End Users 外掛中存在重大資安漏洞 (CVE-2026-83529)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11593-b9937-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-83529"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-83529",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 WordPress；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-17"
+ },
+ {
+  "id": "1f501529c17d",
+  "date": "2026-12-17",
+  "source": "TWCERT",
+  "title": "微軟多項產品存在高風險安全漏洞(CVE-2026-118148)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11599-40518-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-118148"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-118148",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Windows；CVSS 最高 8.8 → 中",
   "auto": true,
   "assessed": "2026-12-17"
  },
