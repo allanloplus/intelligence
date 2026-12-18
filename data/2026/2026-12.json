@@ -4805,6 +4805,38 @@
   "assessed": "2026-12-17"
  },
  {
+  "id": "d705fe031be7",
+  "date": "2026-12-18",
+  "source": "ITHome",
+  "title": "【資安日報】12月18日，PHP修補存在逾20年的Apache元件重大漏洞",
+  "url": "https://www.ithome.com.tw/news/181477",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-143945",
+   "CVE-2026-131524",
+   "CVE-2026-142383",
+   "CVE-2026-58072",
+   "CVE-2026-58073",
+   "CVE-2026-154269",
+   "CVE-2026-151754",
+   "CVE-2026-133146"
+  ],
+  "kev": "無 CVE 編號",
+  "automatable": "無 CVE 編號",
+  "impact": "無 CVE 編號",
+  "duePublic": "無 CVE 編號",
+  "dueInternal": "無 CVE 編號",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 Apache、PHP；資安日報：以標題頭條新聞評估，同日另提及 8 個 CVE；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-18"
+ },
+ {
   "id": "e9c0145e0821",
   "date": "2026-12-18",
   "source": "NICS",
@@ -4909,6 +4941,233 @@
   "severity": "中",
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Veeam；CVSS 最高 9.5 → 中",
+  "auto": true,
+  "assessed": "2026-12-18"
+ },
+ {
+  "id": "45be60264fb9",
+  "date": "2026-12-18",
+  "source": "TWCERT",
+  "title": "Apache Tomcat 存在 5 個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11603-15ad9-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-94232",
+   "CVE-2026-135902",
+   "CVE-2026-136767",
+   "CVE-2026-138046",
+   "CVE-2026-136989",
+   "CVE-2026-65637"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-94232",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-135902",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-136767",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-138046",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-136989",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   },
+   {
+    "cve": "CVE-2026-65637",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、Tomcat；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-18"
+ },
+ {
+  "id": "72204ef7d6f3",
+  "date": "2026-12-18",
+  "source": "TWCERT",
+  "title": "PHP 存在 5 個重大資安漏洞",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11602-8c46f-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-151070",
+   "CVE-2026-128988",
+   "CVE-2026-150630",
+   "CVE-2026-150691",
+   "CVE-2026-151113"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-151070",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-128988",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.2
+   },
+   {
+    "cve": "CVE-2026-150630",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.2
+   },
+   {
+    "cve": "CVE-2026-150691",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.2
+   },
+   {
+    "cve": "CVE-2026-151113",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.2
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、PHP、MySQL；CVSS 最高 9.3 → 中",
+  "auto": true,
+  "assessed": "2026-12-18"
+ },
+ {
+  "id": "c620206f31f9",
+  "date": "2026-12-18",
+  "source": "TWCERT",
+  "title": "SonicWall 的 SMA1000 系列設備存在重大資安漏洞 (CVE-2026-152654)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11604-9f3f6-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-152654",
+   "CVE-2026-15265"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-152654",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13"
+   },
+   {
+    "cve": "CVE-2026-15265",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.3
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall；CVSS 最高 9.8 → 中",
   "auto": true,
   "assessed": "2026-12-18"
  }
