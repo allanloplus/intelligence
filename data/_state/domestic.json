@@ -56,6 +56,11 @@
   "kev": false,
   "total": true
  },
+ "CVE-2026-108146": {
+  "auto": false,
+  "kev": false,
+  "total": false
+ },
  "CVE-2026-109518": {
   "auto": false,
   "dueInternal": "待下次系統更新",

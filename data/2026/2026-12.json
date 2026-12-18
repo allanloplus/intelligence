@@ -4803,5 +4803,113 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 Windows；含攻擊活動字詞 → 中",
   "auto": true,
   "assessed": "2026-12-17"
+ },
+ {
+  "id": "e9c0145e0821",
+  "date": "2026-12-18",
+  "source": "NICS",
+  "title": "Veeam Backup & Replication存在7項高風險安全漏洞，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/72df54f4-8705-4854-88ca-1c94a3c8266b",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-87904",
+   "CVE-2026-93027",
+   "CVE-2026-105479",
+   "CVE-2026-108143",
+   "CVE-2026-108146",
+   "CVE-2026-108145",
+   "CVE-2026-108144"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-108146",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "部分控制",
+    "duePublic": "60天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 8／16",
+    "cvss": 8.5
+   },
+   {
+    "cve": "CVE-2026-87904",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.4
+   },
+   {
+    "cve": "CVE-2026-93027",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.4
+   },
+   {
+    "cve": "CVE-2026-105479",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-108143",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 7.7
+   },
+   {
+    "cve": "CVE-2026-108145",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.4
+   },
+   {
+    "cve": "CVE-2026-108144",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.5
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Veeam；CVSS 最高 9.5 → 中",
+  "auto": true,
+  "assessed": "2026-12-18"
  }
 ]
