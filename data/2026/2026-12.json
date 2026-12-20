@@ -5214,5 +5214,27 @@
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單 → 現行不影響",
   "auto": true,
   "assessed": "2026-12-19"
+ },
+ {
+  "id": "421dd1534ebc",
+  "date": "2026-12-20",
+  "source": "TechNews",
+  "title": "網銀出現異常登入，國泰世華啟動資安應變阻擋攻擊",
+  "url": "https://infosecu.technews.tw/2026/12/20/cathay-bank-abnormal-login-cybersecurity-attack-blocked/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；無攻擊活動字詞 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-20"
  }
 ]
