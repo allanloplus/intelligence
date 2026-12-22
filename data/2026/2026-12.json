@@ -5307,5 +5307,231 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 微軟；無攻擊活動字詞 → 現行不影響",
   "auto": true,
   "assessed": "2026-12-21"
+ },
+ {
+  "id": "67b18ff4a907",
+  "date": "2026-12-22",
+  "source": "NICS",
+  "title": "Barracuda電子郵件安全閘道器(Email Security Gateway，ESG)存在高風險安全漏洞(CVE-2026-151754)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/9b229428-c0c9-41fd-825e-d570a5451572",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-151754"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-151754",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.2
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；已知被利用；CVSS 最高 9.2 → 低",
+  "auto": true,
+  "assessed": "2026-12-22"
+ },
+ {
+  "id": "41647b9246a6",
+  "date": "2026-12-22",
+  "source": "NICS",
+  "title": "Cisco Secure Firewall ASA與Secure FTD存在高風險安全漏洞(CVE-2026-131524)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/bf8bbc6c-7142-4ce7-81b9-eddf647af835",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-131524"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-131524",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 1／9",
+    "cvss": 10
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Cisco；已知被利用；CVSS 最高 10 → 高",
+  "auto": true,
+  "assessed": "2026-12-22"
+ },
+ {
+  "id": "7761e0f14482",
+  "date": "2026-12-22",
+  "source": "NICS",
+  "title": "WatchGuard Fireware OS存在5項高風險安全漏洞(CVE-2026-93887、CVE-2026-129183、CVE-2026-129189、CVE-2026-133164及CVE-2026-142602)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/c24d4d24-8b6e-4395-9954-af5c57d00e83",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-93887",
+   "CVE-2026-129183",
+   "CVE-2026-129189",
+   "CVE-2026-133164",
+   "CVE-2026-142602"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-93887",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-129183",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.5
+   },
+   {
+    "cve": "CVE-2026-129189",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.2
+   },
+   {
+    "cve": "CVE-2026-133164",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-142602",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.7
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 WatchGuard；CVSS 最高 9.5 → 中",
+  "auto": true,
+  "assessed": "2026-12-22"
+ },
+ {
+  "id": "8a44b2ec5bc0",
+  "date": "2026-12-22",
+  "source": "NICS",
+  "title": "pgAdmin 4存在2項高風險安全漏洞(CVE-2026-145783與CVE-2026-145791)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/5f8698e0-105f-4a36-9610-a0d5f7a65730",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-145783",
+   "CVE-2026-145791"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-145783",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-145791",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.3 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-22"
+ },
+ {
+  "id": "7c1115e39615",
+  "date": "2026-12-22",
+  "source": "TechNews",
+  "title": "AI 惡意程式再進化，跨國團隊揭去中心化蠕蟲 Akvan：無中控伺服器、30 秒感染量翻十倍",
+  "url": "https://infosecu.technews.tw/2026/12/22/ai-worm-crisis-akvan/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；含攻擊活動字詞 → 低",
+  "auto": true,
+  "assessed": "2026-12-22"
  }
 ]
