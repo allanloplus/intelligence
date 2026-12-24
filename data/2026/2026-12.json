@@ -6747,6 +6747,176 @@
   "assessed": "2026-12-23"
  },
  {
+  "id": "afc38c7bc1eb",
+  "date": "2026-12-24",
+  "source": "ITHome",
+  "title": "【資安日報】12月24日，近萬項可疑AI技能湧入skills.sh平臺，攻擊者企圖搶占熱門排行榜散布竊資程式",
+  "url": "https://www.ithome.com.tw/news/181652",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2017-10271",
+   "CVE-2026-138442"
+  ],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 2 個 CVE；無攻擊活動字詞 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-25"
+ },
+ {
+  "id": "3e013aeca552",
+  "date": "2026-12-24",
+  "source": "TWCERT",
+  "title": "D-Link DIR-882 存在重大資安漏洞 (CVE-2026-156833)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11626-6e2c2-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-156833"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-156833",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 10
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 D-Link；CVSS 最高 10 → 中",
+  "auto": true,
+  "assessed": "2026-12-25"
+ },
+ {
+  "id": "4b15eeb34f94",
+  "date": "2026-12-24",
+  "source": "TWCERT",
+  "title": "Edimax IC-5150W、IC-5160GC、IC-7113W 及 IC-3140W 中存在重大資安漏洞 (CVE-2026-156910)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11628-3cc1a-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-156910"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-156910",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.9
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-25"
+ },
+ {
+  "id": "bff4650f5ed1",
+  "date": "2026-12-24",
+  "source": "TWCERT",
+  "title": "Grafana 的 OSS 和 Enterprise 存在重大資安漏洞 (CVE-2026-142621)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11625-3c1fd-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-142621"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-142621",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.2
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.2 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-25"
+ },
+ {
+  "id": "3181e42e7de9",
+  "date": "2026-12-24",
+  "source": "TWCERT",
+  "title": "Node.js 中存在重大資安漏洞 (CVE-2026-143945)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11627-15308-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-143945"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-143945",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-25"
+ },
+ {
   "id": "d8fb89643cbe",
   "date": "2026-12-24",
   "source": "TWCERT",
