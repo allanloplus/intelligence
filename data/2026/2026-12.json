@@ -6959,5 +6959,27 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 Microsoft；含攻擊活動字詞 → 中",
   "auto": true,
   "assessed": "2026-12-24"
+ },
+ {
+  "id": "527fb212a97a",
+  "date": "2026-12-25",
+  "source": "TechNews",
+  "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假",
+  "url": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "中",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 微軟；含攻擊活動字詞 → 中",
+  "auto": true,
+  "assessed": "2026-12-26"
  }
 ]
