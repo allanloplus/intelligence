@@ -6981,5 +6981,27 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：命中 微軟；含攻擊活動字詞 → 中",
   "auto": true,
   "assessed": "2026-12-26"
+ },
+ {
+  "id": "80e2bcf2c05a",
+  "date": "2026-12-26",
+  "source": "TechNews",
+  "title": "Coinbase 證實存款處理系統有漏洞！駭客搬空約 8,500 萬美元自有資金",
+  "url": "https://infosecu.technews.tw/2026/12/26/coinbase/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "無 CVE 編號",
+  "automatable": "無 CVE 編號",
+  "impact": "無 CVE 編號",
+  "duePublic": "無 CVE 編號",
+  "dueInternal": "無 CVE 編號",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-26"
  }
 ]
