@@ -7003,5 +7003,27 @@
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單 → 現行不影響",
   "auto": true,
   "assessed": "2026-12-26"
+ },
+ {
+  "id": "3e4aa6b46f44",
+  "date": "2026-12-27",
+  "source": "TechNews",
+  "title": "AI 加速挖漏洞，iOS 還比 Android 安全嗎？",
+  "url": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "無 CVE 編號",
+  "automatable": "無 CVE 編號",
+  "impact": "無 CVE 編號",
+  "duePublic": "無 CVE 編號",
+  "dueInternal": "無 CVE 編號",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：標題含漏洞／修補字詞；資產：命中 Android、iOS → 低",
+  "auto": true,
+  "assessed": "2026-12-27"
  }
 ]
