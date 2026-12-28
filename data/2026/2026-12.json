@@ -61,7 +61,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、Tomcat；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "0ccf25b76b64",
@@ -97,7 +97,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Office；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "cf98e9a1f168",
@@ -133,7 +133,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 F5、NGINX、Synology；CVSS 最高 9.2 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "06b2a17c8d80",
@@ -206,7 +206,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、ESXi、vCenter；CVSS 最高 9.8 → 中；2026-12-16 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "fcae49da0dff",
@@ -242,7 +242,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Android；CVSS 最高 9.1 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "33cd540f07fd",
@@ -278,7 +278,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、Tomcat；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "9de1ee2b0bf0",
@@ -314,7 +314,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Android、iOS、Linux；CVSS 最高 9.8 → 中；2026-12-09 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "e2579dbef706",
@@ -350,7 +350,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 F5、NGINX、Synology；CVSS 最高 9.2 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "d2f1973a2774",
@@ -438,7 +438,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "ae54cd999f94",
@@ -474,7 +474,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 MySQL；CVSS 最高 9.1 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "908a6a15c725",
@@ -510,7 +510,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall、Linux；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "073101960621",
@@ -799,7 +799,7 @@
   "countermeasure": "列入風險評鑑",
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；已知被利用；CVSS 最高 10 → 低",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "1cfaefbfa1cd",
@@ -979,7 +979,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 D-Link；CVSS 最高 10 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "6abe649fc9c7",
@@ -1015,7 +1015,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "de60c84172df",
@@ -1063,7 +1063,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "f84042942fa8",
@@ -1111,7 +1111,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 8.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "62df136cb521",
@@ -1147,7 +1147,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 D-Link；CVSS 最高 10 → 中；2026-12-10 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "b57b75313dd0",
@@ -1195,7 +1195,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 HPE；CVSS 最高 10 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "c503f6204ec7",
@@ -1231,7 +1231,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Azure；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "fc2c28d56ab4",
@@ -1267,7 +1267,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.3 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "2e239d2c2825",
@@ -1363,7 +1363,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Synology；CVSS 最高 9.9 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "9e1e1764f3b7",
@@ -1399,7 +1399,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Synology；CVSS 最高 10 → 中；2026-12-09 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "bb5a53751d19",
@@ -1435,7 +1435,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Office；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "67611fdac447",
@@ -1527,7 +1527,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.1 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "54bcb5743523",
@@ -1623,7 +1623,7 @@
   "countermeasure": "列入風險評鑑",
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；已知被利用；CVSS 最高 9.8 → 低",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "979baeecc7cc",
@@ -1659,7 +1659,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Exchange；已知被利用；CVSS 最高 9.3 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "b16142b7ddf7",
@@ -1695,7 +1695,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Android、iOS、Linux；CVSS 最高 10 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "82aa40751e75",
@@ -1786,7 +1786,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響；2026-12-10 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "be1e75046c50",
@@ -1858,7 +1858,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Ivanti；CVSS 最高 10 → 中；2026-12-10 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "0f816eadf64d",
@@ -1894,7 +1894,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Ivanti；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "b5bf0f23e901",
@@ -1930,7 +1930,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 10 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "97a284bebbe4",
@@ -1993,7 +1993,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 Windows；資安日報：以標題頭條新聞評估，同日另提及 3 個 CVE；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "1b0ce9553754",
@@ -2029,7 +2029,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Azure；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "ca597dc087c3",
@@ -2065,7 +2065,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Office；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "88a7554e1606",
@@ -2125,7 +2125,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "0949ab1246cd",
@@ -2161,7 +2161,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Cisco；已知被利用；CVSS 最高 6.5 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "1bfed2c7485f",
@@ -2197,7 +2197,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.1 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "ffe4ba997808",
@@ -2233,7 +2233,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；已知被利用；CVSS 最高 9.6 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "64beec4d365b",
@@ -2269,7 +2269,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "5280eb7cd351",
@@ -2306,7 +2306,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.8 → 中；2026-12-17 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "cde69aa37a4a",
@@ -2342,7 +2342,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.1 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "b61d0612ca32",
@@ -2378,7 +2378,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "8ef12953710a",
@@ -2414,7 +2414,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "9cdd89f82731",
@@ -2462,7 +2462,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、Exchange；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "191508ede784",
@@ -2498,7 +2498,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "9427b71e646b",
@@ -2534,7 +2534,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 OpenSSL；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "ebb4fbff065d",
@@ -2642,7 +2642,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 SAP；CVSS 最高 10 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "3c4340ff9635",
@@ -2678,7 +2678,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows；CVSS 最高 9.6 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "1334d2b184e1",
@@ -2714,7 +2714,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Windows；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "2e433f022857",
@@ -2750,7 +2750,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Windows、OpenSSH；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "0f41960723ca",
@@ -2786,7 +2786,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "98ecaa0aafa0",
@@ -2822,7 +2822,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；CVSS 最高 7.5 → 中；2026-12-17 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "ee95fe1bc1d3",
@@ -2858,7 +2858,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "b68bb2a638bf",
@@ -2923,7 +2923,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；已知被利用；CVSS 最高 8.1 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "61909ad410ee",
@@ -2995,7 +2995,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Apache；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "0fb779476ab1",
@@ -3055,7 +3055,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "9842c284ea3f",
@@ -3091,7 +3091,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 微軟；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "d0f4f4d6d66a",
@@ -3174,7 +3174,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "73febcbf7f06",
@@ -3210,7 +3210,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 10 → 現行不影響；2026-12-16 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "3de93a985488",
@@ -3246,7 +3246,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 WordPress；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "d5d3dd607566",
@@ -3342,7 +3342,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "bfa3a96c4fd8",
@@ -3378,7 +3378,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.1 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "ba4d5f3ffae8",
@@ -3415,7 +3415,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；CVSS 最高 9.8 → 中；2026-12-17 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "dad83cf0e4ec",
@@ -3463,7 +3463,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Fortinet；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "a2f3e1ace36b",
@@ -3535,7 +3535,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Ivanti；CVSS 最高 10 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "b2c22ee72431",
@@ -3583,7 +3583,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "f04937225c11",
@@ -4075,7 +4075,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows、Office；CVE 共 248 個，僅評估前 20 個；已知被利用；CVSS 最高 10 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "b0ded2d2f875",
@@ -4243,7 +4243,7 @@
   "countermeasure": "列入風險評鑑",
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；已知被利用；CVSS 最高 9.8 → 低",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "ff723785f4fe",
@@ -4279,7 +4279,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 F5；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "44f5e22f93c0",
@@ -4344,7 +4344,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 5 個 CVE；無攻擊活動字詞；涉及國內 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "c881d26efb52",
@@ -4380,7 +4380,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 趨勢科技；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "c7f654c1ed62",
@@ -4446,7 +4446,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 F5；已知被利用；CVSS 最高 9.8 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "57e428dac700",
@@ -4482,7 +4482,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Oracle；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "108ef8c8d5c0",
@@ -4518,7 +4518,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Kubernetes；CVSS 最高 9.9 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "5d05d8ba6512",
@@ -4554,7 +4554,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Microsoft、微軟、Windows；CVSS 最高 8.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "172f431c1ca9",
@@ -4590,7 +4590,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Cisco；已知被利用；CVSS 最高 10 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "6bb6f7e9d4f2",
@@ -4638,7 +4638,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Oracle；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "e34c86b2daaf",
@@ -4696,7 +4696,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "561236363f93",
@@ -4732,7 +4732,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Kubernetes；CVSS 最高 9.9 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "65690f26d114",
@@ -4780,7 +4780,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Veeam；CVSS 最高 9.3 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "8de79e2ef157",
@@ -4876,7 +4876,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Linux、Veeam；CVSS 最高 9.5 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "38131a0ee293",
@@ -4912,7 +4912,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 WordPress；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "1f501529c17d",
@@ -4948,7 +4948,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 微軟、Windows；CVSS 最高 8.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "f49be61d1334",
@@ -5110,7 +5110,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Windows、Veeam；CVSS 最高 9.5 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "45be60264fb9",
@@ -5206,7 +5206,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、Tomcat；CVSS 最高 9.8 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "72204ef7d6f3",
@@ -5290,7 +5290,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Apache、PHP、MySQL；CVSS 最高 9.3 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "c620206f31f9",
@@ -5308,14 +5308,15 @@
   "cve_detail": [
    {
     "cve": "CVE-2026-152654",
-    "kev": "否",
+    "kev": "是",
     "automatable": "是",
     "impact": "完全控制",
     "duePublic": "3天",
-    "dueInternal": "60天",
-    "source": "CISA SSVC",
-    "dueSource": "表一類型 5／13",
-    "cvss": 9.8
+    "dueInternal": "3天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8,
+    "note": "警訊發布後已列入 CISA KEV，期限依表一重新評估"
    },
    {
     "cve": "CVE-2026-15265",
@@ -5329,16 +5330,16 @@
     "cvss": 9.3
    }
   ],
-  "kev": "否",
+  "kev": "是",
   "automatable": "是",
   "impact": "完全控制",
   "duePublic": "3天",
-  "dueInternal": "60天",
+  "dueInternal": "3天",
   "severity": "中",
   "countermeasure": "技術預防和檢測控制",
-  "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall；CVSS 最高 9.8 → 中",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall；CVSS 最高 9.8 → 中；2026-12-29 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "c353a2cb327d",
@@ -5529,7 +5530,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 5 個 CVE；CVSS 最高 9.9 → 現行不影響；2026-12-23 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "67b18ff4a907",
@@ -5565,7 +5566,7 @@
   "countermeasure": "列入風險評鑑",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；已知被利用；CVSS 最高 9.2 → 低",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "41647b9246a6",
@@ -5601,7 +5602,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Cisco；已知被利用；CVSS 最高 10 → 高",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "7761e0f14482",
@@ -5685,7 +5686,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 WatchGuard；CVSS 最高 9.5 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "8a44b2ec5bc0",
@@ -5733,7 +5734,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.3 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "3911ce77dff0",
@@ -6016,7 +6017,7 @@
   "countermeasure": "列入風險評鑑",
   "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；CVE 共 37 個，僅評估前 20 個；已知被利用；CVSS 最高 10 → 低",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "5ee0c7488933",
@@ -6052,7 +6053,7 @@
   "countermeasure": "列入風險評鑑",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；已知被利用；CVSS 最高 9.8 → 低",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "5a955707e1d9",
@@ -6220,7 +6221,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "eaa01df3b4b6",
@@ -6256,7 +6257,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "f81b7ddab136",
@@ -6276,6 +6277,17 @@
    "CVE-2026-155716"
   ],
   "cve_detail": [
+   {
+    "cve": "CVE-2026-155716",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.1
+   },
    {
     "cve": "CVE-2026-155706",
     "kev": "否",
@@ -6330,17 +6342,6 @@
     "source": "CISA SSVC",
     "dueSource": "表一類型 7／15",
     "cvss": 8.8
-   },
-   {
-    "cve": "CVE-2026-155716",
-    "kev": "否",
-    "automatable": "否",
-    "impact": "完全控制",
-    "duePublic": "14天",
-    "dueInternal": "待下次系統更新",
-    "source": "CISA SSVC",
-    "dueSource": "表一類型 7／15",
-    "cvss": 9.1
    }
   ],
   "kev": "否",
@@ -6352,7 +6353,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 HPE；CVSS 最高 9.2 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "3e862b15be06",
@@ -6475,7 +6476,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 8.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "d981859b3067",
@@ -6546,7 +6547,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Azure、Kubernetes；CVSS 最高 9.9 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "17eda5d30c00",
@@ -6630,7 +6631,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 WatchGuard；CVSS 最高 9.5 → 中",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "445627691b93",
@@ -6678,7 +6679,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.3 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-23"
+  "assessed": "2026-12-29"
  },
  {
   "id": "7c1115e39615",
@@ -6806,7 +6807,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 D-Link；CVSS 最高 10 → 中",
   "auto": true,
-  "assessed": "2026-12-25"
+  "assessed": "2026-12-29"
  },
  {
   "id": "4b15eeb34f94",
@@ -6842,7 +6843,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-25"
+  "assessed": "2026-12-29"
  },
  {
   "id": "bff4650f5ed1",
@@ -6878,7 +6879,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.2 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-25"
+  "assessed": "2026-12-29"
  },
  {
   "id": "3181e42e7de9",
@@ -6900,7 +6901,7 @@
     "impact": "完全控制",
     "duePublic": "3天",
     "dueInternal": "60天",
-    "source": "CISA SSVC",
+    "source": "國內警訊",
     "dueSource": "表一類型 5／13",
     "cvss": 9.8
    }
@@ -6914,7 +6915,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-25"
+  "assessed": "2026-12-29"
  },
  {
   "id": "d8fb89643cbe",
@@ -7027,6 +7028,28 @@
   "assessed": "2026-12-27"
  },
  {
+  "id": "d357d42626a5",
+  "date": "2026-12-28",
+  "source": "ITHome",
+  "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+  "url": "https://www.ithome.com.tw/news/181707",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：安全事件情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：標題描述已發生的資安事件；資產：未命中資產清單；資安日報：以標題頭條新聞評估 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-29"
+ },
+ {
   "id": "09c3ae00fbd5",
   "date": "2026-12-28",
   "source": "NICS",
@@ -7060,7 +7083,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 HPE；CVSS 最高 9.1 → 中",
   "auto": true,
-  "assessed": "2026-12-28"
+  "assessed": "2026-12-29"
  },
  {
   "id": "26613fd97dee",
@@ -7096,7 +7119,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-28"
+  "assessed": "2026-12-29"
  },
  {
   "id": "bc53729a3586",
@@ -7132,7 +7155,7 @@
   "countermeasure": "僅列入知識庫",
   "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
   "auto": true,
-  "assessed": "2026-12-28"
+  "assessed": "2026-12-29"
  },
  {
   "id": "75d5e9dc757a",
@@ -7168,7 +7191,7 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 Palo Alto；CVSS 最高 6.3 → 中",
   "auto": true,
-  "assessed": "2026-12-28"
+  "assessed": "2026-12-29"
  },
  {
   "id": "f5816e6a769c",
@@ -7185,26 +7208,27 @@
   "cve_detail": [
    {
     "cve": "CVE-2026-152654",
-    "kev": "否",
+    "kev": "是",
     "automatable": "是",
     "impact": "完全控制",
     "duePublic": "3天",
-    "dueInternal": "60天",
+    "dueInternal": "3天",
     "source": "國內警訊",
-    "dueSource": "表一類型 5／13",
-    "cvss": 9.8
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8,
+    "note": "警訊發布後已列入 CISA KEV，期限依表一重新評估"
    }
   ],
-  "kev": "否",
+  "kev": "是",
   "automatable": "是",
   "impact": "完全控制",
   "duePublic": "3天",
-  "dueInternal": "60天",
+  "dueInternal": "3天",
   "severity": "中",
   "countermeasure": "技術預防和檢測控制",
-  "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall；CVSS 最高 9.8 → 中",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall；CVSS 最高 9.8 → 中；2026-12-29 弱點欄位依最新資料更新",
   "auto": true,
-  "assessed": "2026-12-28"
+  "assessed": "2026-12-29"
  },
  {
   "id": "6f9ea1be5f54",
@@ -7252,7 +7276,103 @@
   "countermeasure": "技術預防和檢測控制",
   "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、vCenter；CVSS 最高 8.8 → 中",
   "auto": true,
-  "assessed": "2026-12-28"
+  "assessed": "2026-12-29"
+ },
+ {
+  "id": "be4b61578bac",
+  "date": "2026-12-28",
+  "source": "TWCERT",
+  "title": "12/21至12/27 Known Exploited Vulnerabilities Catalog(KEV)週報",
+  "url": "https://www.twcert.org.tw/tw/cp-168-11629-56c6f-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-145459",
+   "CVE-2026-156441",
+   "CVE-2026-156442",
+   "CVE-2026-138442",
+   "CVE-2026-144980",
+   "CVE-2026-125615"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-145459",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 7
+   },
+   {
+    "cve": "CVE-2026-156441",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.1
+   },
+   {
+    "cve": "CVE-2026-156442",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 7.7
+   },
+   {
+    "cve": "CVE-2026-138442",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.3
+   },
+   {
+    "cve": "CVE-2026-144980",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 2／10",
+    "cvss": 8.7
+   },
+   {
+    "cve": "CVE-2026-125615",
+    "kev": "是",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "3天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 1／9",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "是",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "3天",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；已知被利用；CVSS 最高 9.8 → 低",
+  "auto": true,
+  "assessed": "2026-12-29"
  },
  {
   "id": "9ae1953d3f19",
