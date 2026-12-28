@@ -23,6 +23,11 @@
   "kev": true,
   "total": false
  },
+ "CVE-2026-0340": {
+  "auto": false,
+  "kev": false,
+  "total": true
+ },
  "CVE-2026-102895": {
   "auto": true,
   "dueInternal": "3天",
@@ -417,6 +422,11 @@
   "kev": true,
   "total": true
  },
+ "CVE-2026-143945": {
+  "auto": true,
+  "kev": false,
+  "total": true
+ },
  "CVE-2026-145693": {
   "auto": false,
   "kev": true,
@@ -462,9 +472,34 @@
   "kev": false,
   "total": true
  },
+ "CVE-2026-149565": {
+  "auto": false,
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-149568": {
+  "auto": false,
+  "kev": false,
+  "total": true
+ },
  "CVE-2026-151754": {
   "auto": true,
   "kev": true,
+  "total": true
+ },
+ "CVE-2026-152654": {
+  "auto": true,
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-155101": {
+  "auto": true,
+  "kev": false,
+  "total": true
+ },
+ "CVE-2026-155716": {
+  "auto": false,
+  "kev": false,
   "total": true
  },
  "CVE-2026-19868": {

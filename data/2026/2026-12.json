@@ -7025,5 +7025,255 @@
   "basis": "類別：標題含漏洞／修補字詞；資產：命中 Android、iOS → 低",
   "auto": true,
   "assessed": "2026-12-27"
+ },
+ {
+  "id": "09c3ae00fbd5",
+  "date": "2026-12-28",
+  "source": "NICS",
+  "title": "HPE iLO 7存在高風險安全漏洞(CVE-2026-155716)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/40280825-fb42-457d-9175-4ef5a66e5295",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-155716"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-155716",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9.1
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 HPE；CVSS 最高 9.1 → 中",
+  "auto": true,
+  "assessed": "2026-12-28"
+ },
+ {
+  "id": "26613fd97dee",
+  "date": "2026-12-28",
+  "source": "NICS",
+  "title": "MongoDB Ops Manager存在高風險安全漏洞(CVE-2026-155101)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/9d26fc0d-ee39-42e6-b6dc-dd7b17681aa5",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-155101"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-155101",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-28"
+ },
+ {
+  "id": "bc53729a3586",
+  "date": "2026-12-28",
+  "source": "NICS",
+  "title": "Node.js存在高風險安全漏洞(CVE-2026-143945)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/ca5a9032-0625-4c6e-bbc0-73130e291cdb",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-143945"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-143945",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-28"
+ },
+ {
+  "id": "75d5e9dc757a",
+  "date": "2026-12-28",
+  "source": "NICS",
+  "title": "Palo Alto Networks Idira PAM Self-Hosted存在高風險安全漏洞(CVE-2026-0340)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/0fa600cc-7609-4277-a6de-bcf384203b50",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-0340"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-0340",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 6.3
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Palo Alto；CVSS 最高 6.3 → 中",
+  "auto": true,
+  "assessed": "2026-12-28"
+ },
+ {
+  "id": "f5816e6a769c",
+  "date": "2026-12-28",
+  "source": "NICS",
+  "title": "SonicWall SMA 1000系列存在高風險安全漏洞(CVE-2026-152654)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/e1f88455-4554-4a5c-aac0-6ea016b13337",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-152654"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-152654",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "國內警訊",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 SonicWall；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-28"
+ },
+ {
+  "id": "6f9ea1be5f54",
+  "date": "2026-12-28",
+  "source": "NICS",
+  "title": "VMware多項產品存在2項高風險安全漏洞(CVE-2026-149565與CVE-2026-149568)，請儘速確認並進行處置",
+  "url": "https://www.nics.nat.gov.tw/core_business/information_security_information_sharing/Vulnerability_Alert_Announcements/805f2862-19e6-4bfb-910d-d49926506b59",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-149565",
+   "CVE-2026-149568"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-149565",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   },
+   {
+    "cve": "CVE-2026-149568",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "國內警訊",
+    "dueSource": "表一類型 7／15",
+    "cvss": 8.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、vCenter；CVSS 最高 8.8 → 中",
+  "auto": true,
+  "assessed": "2026-12-28"
+ },
+ {
+  "id": "9ae1953d3f19",
+  "date": "2026-12-28",
+  "source": "TechNews",
+  "title": "駭客入侵中國 50 家支付系統，企業被盜轉人民幣數百萬",
+  "url": "https://infosecu.technews.tw/2026/12/28/hackers-breach-chinese-payment-systems-millions-stolen/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；含攻擊活動字詞 → 低",
+  "auto": true,
+  "assessed": "2026-12-28"
  }
 ]
