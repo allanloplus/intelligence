@@ -7430,6 +7430,28 @@
   "assessed": "2026-12-30"
  },
  {
+  "id": "e2f6ceb89285",
+  "date": "2026-12-29",
+  "source": "TWCERT",
+  "title": "2026年AI資安年度回顧：從輔助攻擊走向自主化入侵",
+  "url": "https://www.twcert.org.tw/tw/cp-104-11645-c0290-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；無攻擊活動字詞 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-30"
+ },
+ {
   "id": "1a68b4166212",
   "date": "2026-12-29",
   "source": "TWCERT",
@@ -7570,5 +7592,27 @@
   "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；含攻擊活動字詞 → 低",
   "auto": true,
   "assessed": "2026-12-29"
+ },
+ {
+  "id": "6966e3097324",
+  "date": "2026-12-30",
+  "source": "TechNews",
+  "title": "企業 AI 閘道成駭客新跳板！開源 LiteLLM 爆多起攻擊，目標從盜算力轉向入侵內網",
+  "url": "https://infosecu.technews.tw/2026/12/30/attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：威脅情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：無其他類別特徵，歸為威脅情報；資產：未命中資產清單；含攻擊活動字詞 → 低",
+  "auto": true,
+  "assessed": "2026-12-30"
  }
 ]
