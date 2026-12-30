@@ -7594,6 +7594,36 @@
   "assessed": "2026-12-29"
  },
  {
+  "id": "4c53199baa71",
+  "date": "2026-12-30",
+  "source": "ITHome",
+  "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+  "url": "https://www.ithome.com.tw/news/181805",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [],
+  "cve_detail": [],
+  "cves_other": [
+   "CVE-2026-90436",
+   "CVE-2026-142748",
+   "CVE-2026-149358",
+   "CVE-2020-15175",
+   "CVE-2026-114015",
+   "CVE-2026-160591"
+  ],
+  "kev": "無 CVE 編號",
+  "automatable": "無 CVE 編號",
+  "impact": "無 CVE 編號",
+  "duePublic": "無 CVE 編號",
+  "dueInternal": "無 CVE 編號",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：標題含漏洞／修補字詞；資產：未命中資產清單；資安日報：以標題頭條新聞評估，同日另提及 6 個 CVE；CVSS 最高 9.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2026-12-31"
+ },
+ {
   "id": "6966e3097324",
   "date": "2026-12-30",
   "source": "TechNews",
