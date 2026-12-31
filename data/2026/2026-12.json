@@ -7646,6 +7646,237 @@
   "assessed": "2026-12-30"
  },
  {
+  "id": "a4e4a8846fa8",
+  "date": "2026-12-31",
+  "source": "ITHome",
+  "title": "【資安日報】12月31日，Apache軟體基金會遭駭，Syncope展示環境成入侵破口，備份與憑證遭存取",
+  "url": "https://www.ithome.com.tw/news/181839",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：安全事件情報",
+  "cves": [
+   "CVE-2026-149407"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-149407",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 7.2
+   }
+  ],
+  "cves_other": [
+   "CVE-2026-160777"
+  ],
+  "kev": "否",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "14天",
+  "dueInternal": "待下次系統更新",
+  "severity": "低",
+  "countermeasure": "列入風險評鑑",
+  "basis": "類別：標題描述已發生的資安事件；資產：命中 Apache；資安日報：以標題頭條新聞評估，同日另提及 1 個 CVE → 低",
+  "auto": true,
+  "assessed": "2027-01-01"
+ },
+ {
+  "id": "6cb813a0044c",
+  "date": "2026-12-31",
+  "source": "TWCERT",
+  "title": "Dell System Update存在高風險安全漏洞(CVE-2026-128955)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11742-78fc9-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-128955"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-128955",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.8 → 現行不影響",
+  "auto": true,
+  "assessed": "2027-01-01"
+ },
+ {
+  "id": "911500e3bc58",
+  "date": "2026-12-31",
+  "source": "TWCERT",
+  "title": "EasyVista-OTRS GmbH 的 OTRS 存在重大資安漏洞(CVE-2026-93584)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11738-ec9e1-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-93584"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-93584",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "部分控制",
+    "duePublic": "14天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 6／14",
+    "cvss": 9.9
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "部分控制",
+  "duePublic": "14天",
+  "dueInternal": "60天",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：來源為漏洞警訊公告；資產：未命中資產清單；CVSS 最高 9.9 → 現行不影響",
+  "auto": true,
+  "assessed": "2027-01-01"
+ },
+ {
+  "id": "f31f875443b3",
+  "date": "2026-12-31",
+  "source": "TWCERT",
+  "title": "IBM Security Verify Access與Verify Identity Access存在2項高風險安全漏洞(CVE-2026-16995與CVE-2026-125351)，請儘速確認並進行處置",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11741-f4dbf-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-16995",
+   "CVE-2026-125351"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-16995",
+    "kev": "否",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "14天",
+    "dueInternal": "待下次系統更新",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 7／15",
+    "cvss": 9
+   },
+   {
+    "cve": "CVE-2026-125351",
+    "kev": "否",
+    "automatable": "是",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Docker；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2027-01-01"
+ },
+ {
+  "id": "47445bafba61",
+  "date": "2026-12-31",
+  "source": "TWCERT",
+  "title": "Linux 存在重大資安漏洞(CVE-2026-157840)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11740-ba097-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-157840"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-157840",
+    "kev": "否",
+    "automatable": "是（推定）",
+    "impact": "完全控制（推定）",
+    "duePublic": "3天",
+    "dueInternal": "60天",
+    "source": "CVSS 推定",
+    "dueSource": "表一類型 5／13",
+    "cvss": 9.8
+   }
+  ],
+  "kev": "否",
+  "automatable": "是（推定）",
+  "impact": "完全控制（推定）",
+  "duePublic": "3天",
+  "dueInternal": "60天",
+  "severity": "中",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 Linux；CVSS 最高 9.8 → 中",
+  "auto": true,
+  "assessed": "2027-01-01"
+ },
+ {
+  "id": "032dfbf52b4d",
+  "date": "2026-12-31",
+  "source": "TWCERT",
+  "title": "VMware 的 vCenter 存在資安漏洞(CVE-2026-149566)",
+  "url": "https://www.twcert.org.tw/tw/cp-169-11739-57051-1.html",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：漏洞情報",
+  "cves": [
+   "CVE-2026-149566"
+  ],
+  "cve_detail": [
+   {
+    "cve": "CVE-2026-149566",
+    "kev": "是",
+    "automatable": "否",
+    "impact": "完全控制",
+    "duePublic": "3天",
+    "dueInternal": "14天",
+    "source": "CISA SSVC",
+    "dueSource": "表一類型 3／11",
+    "cvss": 7.2
+   }
+  ],
+  "kev": "是",
+  "automatable": "否",
+  "impact": "完全控制",
+  "duePublic": "3天",
+  "dueInternal": "14天",
+  "severity": "高",
+  "countermeasure": "技術預防和檢測控制",
+  "basis": "類別：來源為漏洞警訊公告；資產：命中 VMware、vCenter；已知被利用；CVSS 最高 7.2 → 高",
+  "auto": true,
+  "assessed": "2027-01-01"
+ },
+ {
   "id": "aa26865c1c3f",
   "date": "2026-12-31",
   "source": "TechNews",
