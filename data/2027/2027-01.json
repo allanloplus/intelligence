@@ -1,0 +1,24 @@
+[
+ {
+  "id": "f2a4d776e0f4",
+  "date": "2027-01-01",
+  "source": "TechNews",
+  "title": "個資外洩頻傳，金管會：聯徵擬增註記民眾可要求金融機構加強查核",
+  "url": "https://infosecu.technews.tw/2027/01/01/frequent-data-leaks-fsc-jcic-flagging-financial-verification/",
+  "origin": "外部資訊",
+  "progress": "OK",
+  "category": "外部：安全事件情報",
+  "cves": [],
+  "cve_detail": [],
+  "kev": "不適用",
+  "automatable": "不適用",
+  "impact": "不適用",
+  "duePublic": "不適用",
+  "dueInternal": "不適用",
+  "severity": "現行不影響",
+  "countermeasure": "僅列入知識庫",
+  "basis": "類別：標題描述已發生的資安事件；資產：未命中資產清單 → 現行不影響",
+  "auto": true,
+  "assessed": "2027-01-01"
+ }
+]
